@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Unsubscribe | LLD Innovations</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: #f4f4f4;
+      font-family: 'Segoe UI', Helvetica Neue, Helvetica, Arial, sans-serif;
+      color: #0A1628;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background: #0A1628;
+      border-radius: 6px;
+      width: 100%;
+      max-width: 560px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(10,22,40,0.18), 0 4px 16px rgba(10,22,40,0.12);
+    }
+    .card-header {
+      background: linear-gradient(115deg, #0A1628 0%, #112240 50%, #0A1628 100%);
+      padding: 40px 32px 28px;
+      text-align: center;
+      border-bottom: 1px solid rgba(201,168,76,0.2);
+    }
+    .brand-row {
+      display: flex; align-items: center; justify-content: center;
+      gap: 14px; margin-bottom: 20px;
+    }
+    .brand-mark { width: 8px; height: 8px; background: #C9A84C; border-radius: 50%; }
+    .brand-name { font-size: 13px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; color: #C9A84C; }
+    .divider { width: 48px; height: 2px; background: #C9A84C; margin: 0 auto 20px; opacity: 0.7; }
+    .card-header h1 { font-size: clamp(22px,4vw,28px); font-weight: 300; color:#fff; letter-spacing:1px; line-height:1.3; }
+    .card-header h1 strong { display:block; font-weight:700; color:#C9A84C; font-size:13px; letter-spacing:3px; text-transform:uppercase; margin-bottom:6px; }
+    .card-header p { margin-top:12px; font-size:14px; color:rgba(255,255,255,0.55); line-height:1.6; letter-spacing:0.3px; }
+    .card-body { background:#0F1D33; padding:36px 32px 40px; }
+    .field-label { display:block; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:rgba(201,168,76,0.8); margin-bottom:10px; }
+    .field-input { width:100%; background:rgba(255,255,255,0.06); border:1px solid rgba(201,168,76,0.25); border-radius:3px; padding:14px 16px; font-size:15px; color:#fff; outline:none; transition:border-color 0.2s,background 0.2s; }
+    .field-input::placeholder { color:rgba(255,255,255,0.3); }
+    .field-input:focus { border-color:#C9A84C; background:rgba(201,168,76,0.06); }
+    .note { margin-top:10px; font-size:12px; color:rgba(255,255,255,0.35); line-height:1.5; }
+    .btn-wrap { margin-top:28px; }
+    .cta-btn { display:block; width:100%; background:#C9A84C; color:#0A1628; border:none; border-radius:3px; padding:16px 24px; font-size:13px; font-weight:800; letter-spacing:2px; text-transform:uppercase; cursor:pointer; transition:opacity 0.18s,transform 0.18s; }
+    .cta-btn:hover { opacity:0.88; transform:translateY(-1px); }
+    .card-footer { background:#0A1628; padding:20px 32px; display:flex; align-items:center; justify-content:space-between; border-top:1px solid rgba(201,168,76,0.1); flex-wrap:wrap; gap:10px; }
+    .card-footer a { color:rgba(201,168,76,0.6); font-size:12px; text-decoration:none; letter-spacing:0.5px; transition:color 0.2s; }
+    .card-footer a:hover { color:#C9A84C; }
+    .card-footer span { font-size:11px; color:rgba(255,255,255,0.2); letter-spacing:0.5px; }
+    .page-footer { margin-top:28px; font-size:12px; color:rgba(10,22,40,0.45); text-align:center; line-height:1.6; }
+    @media(max-width:480px){.card-body{padding:28px 22px 32px;}.card-header{padding:32px 22px 24px;}.card-footer{padding:16px 22px;}}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="card-header">
+      <div class="brand-row">
+        <div class="brand-mark"></div>
+        <div class="brand-name">LLD Innovations</div>
+        <div class="brand-mark"></div>
+      </div>
+      <div class="divider"></div>
+      <h1><strong>Unsubscribe</strong>We respect your inbox.</h1>
+      <p>Enter your email below and we will permanently remove you<br>from all outreach communications. No questions asked.</p>
+    </div>
+    <div class="card-body">
+      <form action="mailto:letslivethelifewealldeserve@gmail.com?subject=Unsubscribe%20Request" method="POST" enctype="text/plain">
+        <label class="field-label" for="email">Your Email Address</label>
+        <input id="email" class="field-input" type="email" name="email" placeholder="you@yourcompany.com" required autocomplete="email" />
+        <p class="note">Your request will open your default mail client with a pre-filled unsubscribe email.<br>Simply hit send — we process all removals within 24 hours.</p>
+        <div class="btn-wrap">
+          <button class="cta-btn" type="submit">Confirm Unsubscribe</button>
+        </div>
+      </form>
+    </div>
+    <div class="card-footer">
+      <a href="https://lldinnovations.com" target="_blank" rel="noopener">lldinnovations.com</a>
+      <span>&copy; 2026 LLD Innovations &mdash; All rights reserved</span>
+    </div>
+  </div>
+  <p class="page-footer">Changed your mind? &nbsp;<a href="https://lldinnovations.com" style="color:#0A1628;font-weight:600;">Return to our website &rarr;</a></p>
+</body>
+</html>
